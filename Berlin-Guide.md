@@ -70,3 +70,7 @@ Berlin is generally very well connected with fast and reliable public transport.
 ###### Taxis
 * Taxis are heavily regulated in Berlin. You typically don't negotiate prices and instead go for the meter
 * Uber works, but at the moment only to hail normal taxis, which they will charge a surcharge on top. MyTaxi is a similar app where you can choose to pay in cash (at meter price) or slightly more using the app
+
+### Miscellaneous
+
+**@martinklepsch:** I compiled this map of nice restaurtants and potentially interesting things to do in and around Nekölln (20min from Prenzlauer Berg via U8) a while ago: https://drive.google.com/open?id=1GFfbk8tszYwsH-TV2dQv90yk4hY&usp=sharing 
