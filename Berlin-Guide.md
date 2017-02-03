@@ -59,9 +59,14 @@ Berlin is generally very well connected with fast and reliable public transport.
 *  You can get a "4 Fahrten Karte", which is 4 singles for 9€. This will print 4 single tickets that are valid for 2 hours after being stamped in the machine next to the ticket machine.
 * A day ticket is 7€ and a week ticket is 30€. It's probably not worth getting a tourist ticket, this is quite pricey to give you a discount on the musuems
 * The area that you want to buy is "AB", unless you go to Schönefeld Airport, which is in the C area. Tegel airport is still within the B area. You can get a single extension to the C area for 1.60€
+
 ###### Types of connections 
 * There are 3 main types of travel around Berlin.
   - U-Bahn, the underground network (which is not entirely underground)
   - S-Bahn, the overground network run by the Deutsche Bahn (same tickets as before)
   - the Straßenbahn, the tram network
 * Near the venue is a U2 station, Eberswaldestr, and some Tram stops. You can get all of these from Alexanderplatz, the centre of East Germany. A good rule of thumb is to get accommodation that you can easily get to Alexanderplatz from (this is an easy requirement!)
+
+###### Taxis
+* Taxis are heavily regulated in Berlin. You typically don't negotiate prices and instead go for the meter
+* Uber works, but at the moment only to hail normal taxis, which they will charge a surcharge on top. MyTaxi is a similar app where you can choose to pay in cash (at meter price) or slightly more using the app
