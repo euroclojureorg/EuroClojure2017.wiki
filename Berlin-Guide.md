@@ -1,7 +1,7 @@
 Help your fellow attendees find awesome ways to eat, drink and be merry while visiting Berlin for [EuroClojure](www.euroclojure.org)!
 
 #### Food & Drinks
-The app "foursquare" is generally very often used in Berlin, so tends to have  more up to date reviews than Yelp (which should also be very full).
+The app "foursquare" is generally very often used in Berlin, so tends to have more up to date reviews than Yelp (which should also be very full).
 
 If you are American, you should avoid the Mexican food to not be disappointed. If you are British or Indian, you should similarly avoid the Indian food. You *should* try Vietnamese food here if you get the chance. Also, the Döner Kebab was invented here, should that take your fancy.
 
@@ -43,7 +43,7 @@ N.B. a lot of bars in Berlin are smoking bars. If they serve (substantial) food 
 * C-Base, a unique hackerspace home of the Chaos Communication Club, with much neon lighting and supposedly a crashed spaceship
 
 #### Coffee
-* "the barn" is often recommended
+* The Barn is often recommended, but note that children and laptops are forbidden in this cafe.
 
 #### Music
 * there are a couple of "dance clubs" that people of Berlin have been known to attend. Check out residentadvisor.net. If you intend on doing this, remember to pack black clothes.
