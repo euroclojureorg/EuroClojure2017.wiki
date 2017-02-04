@@ -28,7 +28,10 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 * 
 
 #### Kosher
-* [Restaurant Masel Topf](http://restaurant-maseltopf.de/) (modern and varied take on Jewish cuisine) Rykestr. 2 
+* [Restaurant Masel Topf](http://restaurant-maseltopf.de/) (modern and varied take on Jewish cuisine) Rykestr. 2
+
+#### Halal
+* [Risa Chicken](http://www.risachicken.de/) halal chicken stuff :)
 
 #### Drinks
 N.B. a lot of bars in Berlin are smoking bars. If they serve (substantial) food however, they're not allowed to be.
