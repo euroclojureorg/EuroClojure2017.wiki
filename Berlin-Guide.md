@@ -59,8 +59,8 @@ Berlin is generally very well connected with fast and reliable public transport.
 ###### Tickets
 * Tickets are based on time here, and it's very important to stamp them before getting on a train. Ticket inspectors are in plain clothes, and charge fines.
 * Except at the airport, you usually cannot buy tickets with a Visa/Mastercard. Either get all your tickets in advance at the airport, or be prepared to pay the machines with cash.
-*  You can get a "4 Fahrten Karte", which is 4 singles for 9€. This will print 4 single tickets that are valid for 2 hours after being stamped in the machine next to the ticket machine.
-* A day ticket is 7€ and a week ticket is 30€. It's probably not worth getting a tourist ticket, this is quite pricey to give you a discount on the musuems
+*  You can get a "4 Fahrten Karte", which is 4 singles for 9€. This will print 4 single tickets that are valid for 2 hours in one direction after being stamped in the machine next to the ticket machine.
+* A day ticket is 7€ and a week ticket is 30€. It's probably not worth getting a tourist ticket, this is quite pricey to give you a discount on the museums
 * The area that you want to buy is "AB", unless you go to Schönefeld Airport, which is in the C area. Tegel airport is still within the B area. You can get a single extension to the C area for 1.60€
 
 ###### Types of connections 
