@@ -40,6 +40,7 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 #### Drinks
 N.B. a lot of bars in Berlin are smoking bars. If they serve (substantial) food however, they're not allowed to be.  
 * [Prater Garten](https://www.google.de/maps/place/Prater+Garten+Berlin/@52.5397453,13.4102803,17.18z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x7199f1fd1c97a3eb!8m2!3d52.53977!4d13.4099279) nice chilled open air beer garden
+* [Herman Belgian Beer Bar](https://www.google.de/maps/place/HERMAN+Belgian+Bar/@52.5323584,13.4121072,20.76z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x48d197e72bc72b73!8m2!3d52.5323806!4d13.4121428)
 
 #### Unique Places
 * Normal tourist landmarks, check out the Jewish memorial in Mitte, the wall memorial near Bernauer Straße, and the "East Side Galleries" by Ostbahnhof where the old Berlin wall was turned into a graffit canvas for some of the best graffiti artists in the world
