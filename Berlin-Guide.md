@@ -16,6 +16,7 @@ If you are American, you should avoid the Mexican food to not be disappointed. I
 See also the vegan/vegetarian section.  
 * [Umami](https://www.google.de/maps/place/Umami/@52.5352678,13.4163765,17.81z/data=!4m5!3m4!1s0x0:0xee7614be7f398058!8m2!3d52.5344894!4d13.419439) delicious Vietnamese/Asian fusion kitchen
 * [Lecker Song](https://www.google.de/maps/place/Lecker+Song+-+Dim+Sum+Spezialit%C3%A4ten+aus+Peking/@52.544122,13.4201848,20.5z/data=!4m5!3m4!1s0x0:0xd376c74ffcd553e6!8m2!3d52.5441642!4d13.4202162) Amazing chinese dumplings
+* [Nalu Diner](https://www.google.de/maps/place/Nalu+Diner/@52.543061,13.4201112,18.6z/data=!4m5!3m4!1s0x0:0x69ea9fff44ac1133!8m2!3d52.5430754!4d13.4209981) American fast Food
 
 #### Dinner
 See also the vegan/vegetarian & Pizza section. 
