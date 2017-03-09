@@ -29,19 +29,19 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 * [Lucy Leek](https://www.google.de/maps/place/Lucky+Leek/@52.5350005,13.4165931,19.47z/data=!4m5!3m4!1s0x0:0xb3730c137b6b09e!8m2!3d52.5348646!4d13.4167816) vegan restaurant
 
 #### Pizza
-* [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396227,13.406982,18.93z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63) decent pizza
-* [I Due Forni](https://www.google.de/maps/place/I+Due+Forni/@52.5310775,13.4120502,18.66z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x16e020708f3f9e2d!8m2!3d52.5307899!4d13.4125401) also decent
+* [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396698,13.4071281,19.12z/data=!4m5!3m4!1s0x0:0xd8470c0d471f3f91!8m2!3d52.5398226!4d13.4069842) decent pizza
+* [I Due Forni](https://www.google.de/maps/place/I+Due+Forni/@52.5345954,13.4088097,15.3z/data=!4m5!3m4!1s0x0:0x16e020708f3f9e2d!8m2!3d52.5307893!4d13.4125391) also decent
 
 #### Kosher
-* [Restaurant Masel Topf](https://www.google.de/maps/place/Restaurant+Masel+Topf/@52.5346691,13.4189811,19.52z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0xa64fa6ce3934dd3b!8m2!3d52.534852!4d13.4195403) modern and varied Jewish cuisine, [website](http://restaurant-maseltopf.de/)
+* [Restaurant Masel Topf](https://www.google.de/maps/place/Restaurant+Masel+Topf/@52.5348679,13.4192861,19.26z/data=!4m5!3m4!1s0x0:0xa64fa6ce3934dd3b!8m2!3d52.534852!4d13.4195403) modern and varied Jewish cuisine, [website](http://restaurant-maseltopf.de/)
 
 #### Halal
 * [Risa Chicken](http://www.risachicken.de/) halal chicken stuff :)
 
 #### Drinks
 N.B. a lot of bars in Berlin are smoking bars. If they serve (substantial) food however, they're not allowed to be.  
-* [Prater Garten](https://www.google.de/maps/place/Prater+Garten+Berlin/@52.5397453,13.4102803,17.18z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x7199f1fd1c97a3eb!8m2!3d52.53977!4d13.4099279) nice chilled open air beer garden
-* [Herman Belgian Beer Bar](https://www.google.de/maps/place/HERMAN+Belgian+Bar/@52.5323584,13.4121072,20.76z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x48d197e72bc72b73!8m2!3d52.5323806!4d13.4121428)
+* [Prater Garten](https://www.google.de/maps/place/Prater+Garten+Berlin/@52.5390793,13.4097184,17.33z/data=!4m5!3m4!1s0x0:0x7199f1fd1c97a3eb!8m2!3d52.53977!4d13.4099279) nice chilled open air beer garden
+* [Herman Belgian Beer Bar](https://www.google.de/maps/place/HERMAN+Belgian+Bar/@52.5324676,13.4112049,17z/data=!4m5!3m4!1s0x0:0x48d197e72bc72b73!8m2!3d52.5323806!4d13.4121428)
 
 #### Unique Places
 * Normal tourist landmarks, check out the Jewish memorial in Mitte, the wall memorial near Bernauer Straße, and the "East Side Galleries" by Ostbahnhof where the old Berlin wall was turned into a graffit canvas for some of the best graffiti artists in the world
