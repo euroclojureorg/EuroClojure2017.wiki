@@ -14,7 +14,7 @@ If you are American, you should avoid the Mexican food to not be disappointed. I
 
 #### Lunch
 See also the vegan/vegetarian section.  
-* [Umami](https://www.google.de/maps/place/Umami/@52.53514,13.4187767,17z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0xee7614be7f398058!8m2!3d52.5344894!4d13.419439) delicious Vietnamese/Asian fusion kitchen
+* [Umami](https://www.google.de/maps/place/Umami/@52.5352678,13.4163765,17.81z/data=!4m5!3m4!1s0x0:0xee7614be7f398058!8m2!3d52.5344894!4d13.419439) delicious Vietnamese/Asian fusion kitchen
 
 #### Dinner
 *
@@ -22,14 +22,14 @@ See also the vegan/vegetarian section.
 
 #### Vegan & Vegetarian
 Berlin is an excellent city for Vegan food, amongst the best in the world. Most places will know what the word "vegan" means and be able to cater for it accordingly. Checkout HappyCow and Foursquare for In Prenzlauer Berg, near the venue, you can find:
-* [Vego Foodworld](https://www.google.de/maps/place/VEGO+Good+Food/@52.5454601,13.4171066,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84dff6080fad5:0xb85a520b6d30041!8m2!3d52.5454569!4d13.4192953), a vegan burger restaurant
+* [Vego Foodworld](https://www.google.de/maps/place/VEGO+Good+Food/@52.5454035,13.4188026,18.83z/data=!4m5!3m4!1s0x0:0xb85a520b6d30041!8m2!3d52.5454569!4d13.4192955), a vegan burger restaurant
 * [Café Morgenrot](https://www.google.de/maps/place/Morgenrot/@52.5375219,13.4067818,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!8m2!3d52.5375187!4d13.4089705), a veg social collective cum cafébar
-* [Zula Hummus](https://www.google.de/maps/place/Zula+Hummus-Caf%C3%A9/@52.5373849,13.4157619,17z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x95230bc0fcec5ee5!8m2!3d52.5375333!4d13.4178042) Israeli food
-* [Suppencult](https://www.google.de/maps/place/Suppen+Cult+Suppenk%C3%BCche/@52.5355377,13.4222078,18.76z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x814214d35d01a63c!8m2!3d52.5359361!4d13.42282) vegan/vegetarian/meat soups
+* [Zula Hummus](https://www.google.de/maps/place/Zula+Hummus-Caf%C3%A9/@52.5377217,13.4159747,18.21z/data=!4m5!3m4!1s0x0:0x95230bc0fcec5ee5!8m2!3d52.5375333!4d13.4178042) Israeli food
+* [Suppencult](https://www.google.de/maps/place/Suppen+Cult+Suppenk%C3%BCche/@52.5356105,13.4225041,18.12z/data=!4m5!3m4!1s0x0:0x814214d35d01a63c!8m2!3d52.5359361!4d13.42282) vegan/vegetarian/meat soups
 * [Lucy Leek](https://www.google.de/maps/place/Lucky+Leek/@52.5350005,13.4165931,19.47z/data=!4m5!3m4!1s0x0:0xb3730c137b6b09e!8m2!3d52.5348646!4d13.4167816) vegan restaurant
 
 #### Pizza
-* [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396227,13.406982,18.93z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0xd8470c0d471f3f91!8m2!3d52.5398226!4d13.4069842) decent pizza
+* [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396227,13.406982,18.93z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63) decent pizza
 * [I Due Forni](https://www.google.de/maps/place/I+Due+Forni/@52.5310775,13.4120502,18.66z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x16e020708f3f9e2d!8m2!3d52.5307899!4d13.4125401) also decent
 
 #### Kosher
