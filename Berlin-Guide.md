@@ -32,7 +32,7 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 * [I Due Forni](https://www.google.de/maps/place/I+Due+Forni/@52.5310775,13.4120502,18.66z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x16e020708f3f9e2d!8m2!3d52.5307899!4d13.4125401) also decent
 
 #### Kosher
-* [Restaurant Masel Topf](http://restaurant-maseltopf.de/) (modern and varied take on Jewish cuisine) Rykestr. 2
+* [Restaurant Masel Topf](https://www.google.de/maps/place/Restaurant+Masel+Topf/@52.5346691,13.4189811,19.52z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0xa64fa6ce3934dd3b!8m2!3d52.534852!4d13.4195403) modern and varied Jewish cuisine, [website]((http://restaurant-maseltopf.de/))
 
 #### Halal
 * [Risa Chicken](http://www.risachicken.de/) halal chicken stuff :)
