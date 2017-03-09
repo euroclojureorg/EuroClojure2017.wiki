@@ -17,6 +17,7 @@ See also the vegan/vegetarian section.
 * [Umami](https://www.google.de/maps/place/Umami/@52.5352678,13.4163765,17.81z/data=!4m5!3m4!1s0x0:0xee7614be7f398058!8m2!3d52.5344894!4d13.419439) delicious Vietnamese/Asian fusion kitchen
 
 #### Dinner
+See also the vegan/vegetarian & Pizza section. 
 *
 
 
