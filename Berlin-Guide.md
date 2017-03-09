@@ -9,7 +9,7 @@ If you are American, you should avoid the Mexican food to not be disappointed. I
 * 
 
 #### Breakfast
-* Café Morgenrot around the corner from the venue has a buffet breakfast every Friday-Sunday which is on a "pay what you like" basis, between 6 and 12 euro
+* [Café Morgenrot](https://www.google.de/maps/place/Morgenrot/@52.5375219,13.4067818,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!8m2!3d52.5375187!4d13.4089705) around the corner from the venue has a buffet breakfast every Friday-Sunday which is on a "pay what you like" basis, between 6 and 12 euro
 * You can find bakeries around the city and at most subway places. 
 
 #### Lunch
@@ -21,8 +21,11 @@ If you are American, you should avoid the Mexican food to not be disappointed. I
 
 #### Vegan & Vegetarian
 Berlin is an excellent city for Vegan food, amongst the best in the world. Most places will know what the word "vegan" means and be able to cater for it accordingly. Checkout HappyCow and Foursquare for In Prenzlauer Berg, near the venue, you can find:
-* Vego Foodworld, a vegan fastfood restaurant
-* Café Morgenrot, a veg social collective cum cafébar
+* [Vego Foodworld](https://www.google.de/maps/place/VEGO+Good+Food/@52.5454601,13.4171066,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84dff6080fad5:0xb85a520b6d30041!8m2!3d52.5454569!4d13.4192953), a vegan burger restaurant
+* [Café Morgenrot](https://www.google.de/maps/place/Morgenrot/@52.5375219,13.4067818,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!8m2!3d52.5375187!4d13.4089705), a veg social collective cum cafébar
+* [Zula Hummus](https://www.google.de/maps/place/Zula+Hummus-Caf%C3%A9/@52.5373849,13.4157619,17z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x95230bc0fcec5ee5!8m2!3d52.5375333!4d13.4178042) Israeli food
+* [Umami](https://www.google.de/maps/place/Umami/@52.53514,13.4187767,17z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0xee7614be7f398058!8m2!3d52.5344894!4d13.419439) delicious Vietnamese/Asian fusion kitchen
+* [Suppencult](https://www.google.de/maps/place/Suppen+Cult+Suppenk%C3%BCche/@52.5355377,13.4222078,18.76z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x814214d35d01a63c!8m2!3d52.5359361!4d13.42282) vegan/vegetarian/meat soups
 
 #### Pizza
 * 
