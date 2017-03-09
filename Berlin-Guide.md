@@ -27,7 +27,8 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 * [Café Morgenrot](https://www.google.de/maps/place/Morgenrot/@52.5375219,13.4067818,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!8m2!3d52.5375187!4d13.4089705), a veg social collective cum cafébar
 * [Zula Hummus](https://www.google.de/maps/place/Zula+Hummus-Caf%C3%A9/@52.5377217,13.4159747,18.21z/data=!4m5!3m4!1s0x0:0x95230bc0fcec5ee5!8m2!3d52.5375333!4d13.4178042) Israeli food
 * [Suppencult](https://www.google.de/maps/place/Suppen+Cult+Suppenk%C3%BCche/@52.5356105,13.4225041,18.12z/data=!4m5!3m4!1s0x0:0x814214d35d01a63c!8m2!3d52.5359361!4d13.42282) vegan/vegetarian/meat soups
-* [Lucy Leek](https://www.google.de/maps/place/Lucky+Leek/@52.5350005,13.4165931,19.47z/data=!4m5!3m4!1s0x0:0xb3730c137b6b09e!8m2!3d52.5348646!4d13.4167816) vegan restaurant
+* [Lucy Leek](https://www.google.de/maps/place/Lucky+Leek/@52.5350005,13.4165931,19.47z/data=!4m5!3m4!1s0x0:0xb3730c137b6b09e!8m2!3d52.5348646!4d13.4167816) fancy vegan restaurant
+* [Momos](https://www.google.de/maps/place/momos/@52.5324676,13.4112049,17z/data=!4m5!3m4!1s0x0:0x48f52104a7dd99d3!8m2!3d52.5310765!4d13.4100996) yummi dumplings
 
 #### Pizza
 * [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396698,13.4071281,19.12z/data=!4m5!3m4!1s0x0:0xd8470c0d471f3f91!8m2!3d52.5398226!4d13.4069842) decent pizza
@@ -43,6 +44,7 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 N.B. a lot of bars in Berlin are smoking bars. If they serve (substantial) food however, they're not allowed to be.  
 * [Prater Garten](https://www.google.de/maps/place/Prater+Garten+Berlin/@52.5390793,13.4097184,17.33z/data=!4m5!3m4!1s0x0:0x7199f1fd1c97a3eb!8m2!3d52.53977!4d13.4099279) nice chilled open air beer garden
 * [Herman Belgian Beer Bar](https://www.google.de/maps/place/HERMAN+Belgian+Bar/@52.5324676,13.4112049,17z/data=!4m5!3m4!1s0x0:0x48d197e72bc72b73!8m2!3d52.5323806!4d13.4121428)
+* [Chaostheorie](https://www.google.de/maps/place/Chaostheorie+Berlin/@52.5438889,13.4197667,18.7z/data=!4m5!3m4!1s0x0:0xdb36ea8ccdaea2f5!8m2!3d52.5436071!4d13.4199192) vegan bar, fat and alcohol is the motto
 
 #### Unique Places
 * Normal tourist landmarks, check out the Jewish memorial in Mitte, the wall memorial near Bernauer Straße, and the "East Side Galleries" by Ostbahnhof where the old Berlin wall was turned into a graffit canvas for some of the best graffiti artists in the world
