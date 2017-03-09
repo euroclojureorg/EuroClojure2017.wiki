@@ -28,7 +28,8 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 * [Suppencult](https://www.google.de/maps/place/Suppen+Cult+Suppenk%C3%BCche/@52.5355377,13.4222078,18.76z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x814214d35d01a63c!8m2!3d52.5359361!4d13.42282) vegan/vegetarian/meat soups
 
 #### Pizza
-* 
+* [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396227,13.406982,18.93z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0xd8470c0d471f3f91!8m2!3d52.5398226!4d13.4069842) decent pizza
+* [I Due Forni](https://www.google.de/maps/place/I+Due+Forni/@52.5310775,13.4120502,18.66z/data=!4m12!1m6!3m5!1s0x47a851fea3dc5f81:0xff5bdead1ca70f63!2sMorgenrot!8m2!3d52.5375187!4d13.4089705!3m4!1s0x0:0x16e020708f3f9e2d!8m2!3d52.5307899!4d13.4125401) also decent
 
 #### Kosher
 * [Restaurant Masel Topf](http://restaurant-maseltopf.de/) (modern and varied take on Jewish cuisine) Rykestr. 2
