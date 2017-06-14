@@ -31,6 +31,7 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 * [Suppencult](https://www.google.de/maps/place/Suppen+Cult+Suppenk%C3%BCche/@52.5356105,13.4225041,18.12z/data=!4m5!3m4!1s0x0:0x814214d35d01a63c!8m2!3d52.5359361!4d13.42282) vegan/vegetarian/meat soups
 * [Lucy Leek](https://www.google.de/maps/place/Lucky+Leek/@52.5350005,13.4165931,19.47z/data=!4m5!3m4!1s0x0:0xb3730c137b6b09e!8m2!3d52.5348646!4d13.4167816) fancy vegan restaurant
 * [Momos](https://www.google.de/maps/place/momos/@52.5324676,13.4112049,17z/data=!4m5!3m4!1s0x0:0x48f52104a7dd99d3!8m2!3d52.5310765!4d13.4100996) yummi dumplings
+* [AtayaCaffe](https://www.google.fi/maps/place/Atayacaffe+-+Prenzlauerberg-Berlin/@52.5444615,13.4272524,15.75z/data=!4m5!3m4!1s0x47a84df95fda7af5:0xa375c1e303b1d1de!8m2!3d52.5472343!4d13.4274851) Italian/African vegetarian/vegan fusion
 
 #### Pizza
 * [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396698,13.4071281,19.12z/data=!4m5!3m4!1s0x0:0xd8470c0d471f3f91!8m2!3d52.5398226!4d13.4069842) decent pizza
