@@ -24,6 +24,6 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 * **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana
 
 ## defjoke - impure jokes with Clojure
-Hosted by: Ray McDermott (@raymcdermott)
-Description: Find out how spec and data driven function composition will turn your tired ticklers into roaring ravers. Yes, I read the Wikipedia page on humour so that you don't have to. Wikipedia tells us that surprise is an element of humour, so I hope you will surprise me by adding your interest to the list below 👇
-Interest: Add your ID here if interested
+* **Hosted by:** Ray McDermott (@raymcdermott)
+* **Description:** Find out how spec and data driven function composition will turn your tired ticklers into roaring ravers. Yes, I read the Wikipedia page on humour so that you don't have to. Wikipedia tells us that surprise is an element of humour, so I hope you will surprise me by adding your interest to the list below 👇
+* **Interest:** Add your ID here if interested
