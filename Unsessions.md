@@ -22,3 +22,8 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 * **Hosted by:** Nils Blum-Oeste (nils@blum-oeste.de, @nblumoe on Clojurians-Slack), help/co-host more than welcome!
 * **Description:** People are definitely interested in doing Data Science with Clojure and cool projects, talks and libraries exist. However, a dissatisfaction with the existing ecosystems has also been expressed on multiple occasions. This unsession aims at connecting people interested in Clojure Data Science, to identify and refine the need for libraries, contributors and maintainers. Where should Clojure Data Science be heading? Catching up with Python and R? Establishing a dedicated niche? Becoming a platform for Data Science driven applications? Something completely different? Please join this unsession if you are interested in discussing and shaping these topics.
 * **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana
+
+## defjoke - impure jokes with Clojure
+Hosted by: Ray McDermott (@raymcdermott)
+Description: Find out how spec and data driven function composition will turn your tired ticklers into roaring ravers. Yes, I read the Wikipedia page on humour so that you don't have to. Wikipedia tells us that surprise is an element of humour, so I hope you will surprise me by adding your interest to the list below 👇
+Interest: Add your ID here if interested
