@@ -23,7 +23,7 @@ See also the vegan/vegetarian & Pizza section.
 
 * [Kyo Grill](https://www.google.de/maps/place/KYO+Grill/@52.5378287,13.4064345,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851fea46f8ad7:0x2ce5ca381fd7f3df!8m2!3d52.5378287!4d13.4086231) Yakitori and similar.
 * [The Bird](https://www.google.de/maps/place/The+Bird/@52.5466068,13.4036241,17z/data=!4m5!3m4!1s0x0:0x610e3ff7febdebc6!8m2!3d52.5466068!4d13.4058128) Pretty good burger place
-
+* [Suzette](https://www.google.de/maps/place/Suzette+cr%C3%AAperie/@52.5431457,13.4148455,18z/data=!4m12!1m6!3m5!1s0x47b120ae3dc1a9cd:0x50aa512e0f00c4b9!2sBaguetterie+Crepes+Suzette!8m2!3d53.063951!4d8.9491112!3m4!1s0x0:0xff9f135e28e259c9!8m2!3d52.5431871!4d13.4148719) Crêpes, Galettes
 
 #### Vegan & Vegetarian
 Berlin is an excellent city for Vegan food, amongst the best in the world. Most places will know what the word "vegan" means and be able to cater for it accordingly. Checkout HappyCow and Foursquare for In Prenzlauer Berg, near the venue, you can find:
