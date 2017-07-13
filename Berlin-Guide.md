@@ -20,7 +20,9 @@ See also the vegan/vegetarian section.
 
 #### Dinner
 See also the vegan/vegetarian & Pizza section. 
-*
+
+* [Kyo Grill](https://www.google.de/maps/place/KYO+Grill/@52.5378287,13.4064345,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851fea46f8ad7:0x2ce5ca381fd7f3df!8m2!3d52.5378287!4d13.4086231) Yakitori and similar.
+* [The Bird](https://www.google.de/maps/place/The+Bird/@52.5466068,13.4036241,17z/data=!4m5!3m4!1s0x0:0x610e3ff7febdebc6!8m2!3d52.5466068!4d13.4058128) Pretty good burger place
 
 
 #### Vegan & Vegetarian
@@ -36,6 +38,7 @@ Berlin is an excellent city for Vegan food, amongst the best in the world. Most 
 #### Pizza
 * [il Giradischi](https://www.google.de/maps/place/il+Giradischi/@52.5396698,13.4071281,19.12z/data=!4m5!3m4!1s0x0:0xd8470c0d471f3f91!8m2!3d52.5398226!4d13.4069842) decent pizza
 * [I Due Forni](https://www.google.de/maps/place/I+Due+Forni/@52.5345954,13.4088097,15.3z/data=!4m5!3m4!1s0x0:0x16e020708f3f9e2d!8m2!3d52.5307893!4d13.4125391) also decent
+* [A Magica](https://www.google.de/maps/place/''A+Magica'/@52.5478906,13.413158,17z/data=!3m1!4b1!4m5!3m4!1s0x47a85206cfe76037:0xbe983f0a77ece10f!8m2!3d52.5478906!4d13.4153467) yet another decent pizza in that area.
 
 #### Kosher
 * [Restaurant Masel Topf](https://www.google.de/maps/place/Restaurant+Masel+Topf/@52.5348679,13.4192861,19.26z/data=!4m5!3m4!1s0x0:0xa64fa6ce3934dd3b!8m2!3d52.534852!4d13.4195403) modern and varied Jewish cuisine, [website](http://restaurant-maseltopf.de/)
