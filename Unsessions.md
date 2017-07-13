@@ -29,6 +29,6 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 * **Interest:** Add your ID here if interested -- @foobar27, @vijaykiran
 
 ## The future of REPLs - Unrepl + Unravel
-* **Hosted by:** Paulus Esterhaz (@pesterhazy), Andrea Richiardi (@arichiardi)
-* **Description:** What is the future of Clojure tooling and in particular REPLs? Following up on [Stuart Holloway's Repl Driven Development latest talk](https://vimeo.com/223309989), we will trying to shape what a REPL should look like and why `nRepl` fails on that. We will also explore a very new take on this: `unrepl` (and Paul's client `unravel`).
+* **Hosted by:** Paulus Esterhazy (@pesterhazy), Andrea Richiardi (@arichiardi)
+* **Description:** What is the future of Clojure tooling and in particular REPLs? Following up on [Stuart Holloway's Repl Driven Development latest talk](https://vimeo.com/223309989), we will trying to shape what a REPL should look like and why `nRepl` fails on that. We will also explore a very new take on this: `unrepl` (and Paulus's client `unravel`).
 * **Interest:** Add your ID here if interested -- 
