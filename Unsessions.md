@@ -21,7 +21,7 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 
 * **Hosted by:** Nils Blum-Oeste (nils@blum-oeste.de, @nblumoe on Clojurians-Slack), help/co-host more than welcome!
 * **Description:** People are definitely interested in doing Data Science with Clojure and cool projects, talks and libraries exist. However, a dissatisfaction with the existing ecosystems has also been expressed on multiple occasions. This unsession aims at connecting people interested in Clojure Data Science, to identify and refine the need for libraries, contributors and maintainers. Where should Clojure Data Science be heading? Catching up with Python and R? Establishing a dedicated niche? Becoming a platform for Data Science driven applications? Something completely different? Please join this unsession if you are interested in discussing and shaping these topics.
-* **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin
+* **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin, @viesti
 
 ## defjoke - impure jokes with Clojure
 * **Hosted by:** Ray McDermott (@raymcdermott)
@@ -31,4 +31,4 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 ## The future of REPLs - Unrepl + Unravel
 * **Hosted by:** Paulus Esterhazy (@pesterhazy), Andrea Richiardi (@arichiardi)
 * **Description:** What is the future of Clojure tooling and in particular REPLs? Following up on [Stuart Holloway's Repl Driven Development latest talk](https://vimeo.com/223309989), we will trying to shape what a REPL should look like and why `nRepl` fails on that. We will also explore a very new take on this: `unrepl` (and Paulus's client `unravel`).
-* **Interest:** Add your ID here if interested -- 
+* **Interest:** Add your ID here if interested -- @viesti
