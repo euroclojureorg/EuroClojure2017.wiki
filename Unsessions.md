@@ -37,3 +37,8 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 * **Hosted by:** Alex Miller (@puredanger)
 * **Description:** Open Q&A about spec - bring your questions!
 * **Interest:** Add your ID here if interested -- 
+
+## How to organize local Clojure community
+* **Hosted by**: @danskarda
+* **Description:** Do you want to start Clojure community in your city and do not know where to start? Are you experienced meetup organizer? Come and join our unsession to share your experience and get inspired on how to organize local Clojure meetup / functional programming community. The unsession will be organized as a round table discussion. Please prepare short introduction of your community and set of questions / topics which you are interested in.
+* **Interest:**
