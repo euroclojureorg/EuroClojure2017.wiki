@@ -36,7 +36,7 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 ## clojure.spec
 * **Hosted by:** Alex Miller (@puredanger)
 * **Description:** Open Q&A about spec - bring your questions!
-* **Interest:** Add your ID here if interested -- 
+* **Interest:** Add your ID here if interested -- @bsb
 
 ## How to organize local Clojure community
 * **Hosted by**: @danskarda
