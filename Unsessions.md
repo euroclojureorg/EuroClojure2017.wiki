@@ -42,3 +42,8 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 * **Hosted by**: @danskarda
 * **Description:** Do you want to start Clojure community in your city and do not know where to start? Are you experienced meetup organizer? Come and join our unsession to share your experience and get inspired on how to organize local Clojure meetup / functional programming community. The unsession will be organized as a round table discussion. Please prepare short introduction of your community and set of questions / topics which you are interested in.
 * **Interest:**
+
+## Workflow/business process engine in Clojure
+* **Hosted by**: @gene (Eugene Lukyanchuk, agnivalent@gmail.com)
+* **Description:** How can we easily describe a business process going through a graph of manual or automatic steps? How can we describe what pieces of data are transformed and when? Can we genereate user interfaces, validation and controllers based on that data? Is it easy to apply role-based access to the actions? I think all this can be done in much simpler way in Clojure than in those monstrous Java frameworks. Let's discuss that if you're interested!
+* **Interest:**
