@@ -46,4 +46,4 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 ## Workflow/business process engine in Clojure
 * **Hosted by**: @gene (Eugene Lukyanchuk, agnivalent@gmail.com)
 * **Description:** How can we easily describe a business process going through a graph of manual or automatic steps? How can we describe what pieces of data are transformed and when? Can we genereate user interfaces, validation and controllers based on that data? Is it easy to apply role-based access to the actions? I think all this can be done in much simpler way in Clojure than in those monstrous Java frameworks. Let's discuss that if you're interested!
-* **Interest:**
+* **Interest:** @jacobmendoza
