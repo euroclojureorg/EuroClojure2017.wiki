@@ -58,3 +58,10 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 * **Hosted by**: @gene (Eugene Lukyanchuk, agnivalent@gmail.com)
 * **Description:** How can we easily describe a business process going through a graph of manual or automatic steps? How can we describe what pieces of data are transformed and when? Can we genereate user interfaces, validation and controllers based on that data? Is it easy to apply role-based access to the actions? I think all this can be done in much simpler way in Clojure than in those monstrous Java frameworks. Let's discuss that if you're interested!
 * **Interest:** @jacobmendoza, @rogeroo
+
+<a name="beginners"/>
+
+## Improving the Clojure beginner's experience
+* **Hosted by:** Dave Liepmann (@daveliepmann)
+* **Description:** Are you relatively new to Clojure, or proficient in Clojure and interested in broadening the community? Please join and share your experience and thoughts. We'll talk about what Clojure beginners need to be successful--tooling, learning materials, community--and how we can make it better. Will include (but not be limited to) a demo of a new programming environment custom-built for Clojure beginners.
+* **Interest:** Add your ID here if interested -- 
