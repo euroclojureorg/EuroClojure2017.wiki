@@ -17,6 +17,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## Proposals
 
 <a name="datascience"/>
+
 ### Clojure Data Science: Practitioners, Libraries and Ecosystem
 
 * **Hosted by:** Nils Blum-Oeste (nils@blum-oeste.de, @nblumoe on Clojurians-Slack), help/co-host more than welcome!
@@ -24,30 +25,35 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 * **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin, @viesti, @Jell, @Robsteranium, @jkouros, @julienba, @obarbeau
 
 <a name="defjoke"/>
+
 ## defjoke - impure jokes with Clojure
 * **Hosted by:** Ray McDermott (@raymcdermott)
 * **Description:** Find out how spec and data driven function composition will turn your tired ticklers into roaring ravers. Yes, I read the Wikipedia page on humour so that you don't have to. Wikipedia tells us that surprise is an element of humour, so I hope you will surprise me by adding your name to the list below 👇
 * **Interest:** Add your ID here if interested -- @foobar27, @vijaykiran
 
 <a name="repls"/>
+
 ## The future of REPLs - Unrepl + Unravel
 * **Hosted by:** Paulus Esterhazy (@pesterhazy), Andrea Richiardi (@arichiardi)
 * **Description:** What is the future of Clojure tooling and in particular REPLs? Following up on [Stuart Holloway's Repl Driven Development latest talk](https://vimeo.com/223309989), we will trying to shape what a REPL should look like and why `nRepl` fails on that. We will also explore a very new take on this: `unrepl` (and Paulus's client `unravel`).
 * **Interest:** Add your ID here if interested -- @viesti, @Jell, @Dj3bbZ, @obarbeau
 
 <a name="spec"/>
+
 ## clojure.spec
 * **Hosted by:** Alex Miller (@puredanger)
 * **Description:** Open Q&A about spec - bring your questions!
 * **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ
 
 <a name="organize"/>
+
 ## How to organize local Clojure community
 * **Hosted by**: @danskarda
 * **Description:** Do you want to start Clojure community in your city and do not know where to start? Are you experienced meetup organizer? Come and join our unsession to share your experience and get inspired on how to organize local Clojure meetup / functional programming community. The unsession will be organized as a round table discussion. Please prepare short introduction of your community and set of questions / topics which you are interested in.
 * **Interest:**
 
 <a name="workflow"/>
+
 ## Workflow/business process engine in Clojure
 * **Hosted by**: @gene (Eugene Lukyanchuk, agnivalent@gmail.com)
 * **Description:** How can we easily describe a business process going through a graph of manual or automatic steps? How can we describe what pieces of data are transformed and when? Can we genereate user interfaces, validation and controllers based on that data? Is it easy to apply role-based access to the actions? I think all this can be done in much simpler way in Clojure than in those monstrous Java frameworks. Let's discuss that if you're interested!
