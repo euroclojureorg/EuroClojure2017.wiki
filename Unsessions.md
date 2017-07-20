@@ -64,4 +64,4 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## Improving the Clojure beginner's experience
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Are you relatively new to Clojure, or proficient in Clojure and interested in broadening the community? Please join and share your experience and thoughts. We'll talk about what Clojure beginners need to be successful--tooling, learning materials, community--and how we can make it better. Will include (but not be limited to) a demo of a new programming environment custom-built for Clojure beginners.
-* **Interest:** Add your ID here if interested -- 
+* **Interest:** Add your ID here if interested -- @joyclark
