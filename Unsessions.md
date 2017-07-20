@@ -43,7 +43,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## clojure.spec
 * **Hosted by:** Alex Miller (@puredanger)
 * **Description:** Open Q&A about spec - bring your questions!
-* **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ
+* **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ, @mgrbyte
 
 <a name="organize"/>
 
