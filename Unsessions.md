@@ -22,7 +22,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** Nils Blum-Oeste (nils@blum-oeste.de, @nblumoe on Clojurians-Slack), help/co-host more than welcome!
 * **Description:** People are definitely interested in doing Data Science with Clojure and cool projects, talks and libraries exist. However, a dissatisfaction with the existing ecosystems has also been expressed on multiple occasions. This unsession aims at connecting people interested in Clojure Data Science, to identify and refine the need for libraries, contributors and maintainers. Where should Clojure Data Science be heading? Catching up with Python and R? Establishing a dedicated niche? Becoming a platform for Data Science driven applications? Something completely different? Please join this unsession if you are interested in discussing and shaping these topics.
-* **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin, @viesti, @Jell, @Robsteranium, @jkouros, @julienba, @obarbeau, @mi-mina
+* **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin, @viesti, @Jell, @Robsteranium, @jkouros, @julienba, @obarbeau, @mi-mina, @drobban
 
 <a name="defjoke"/>
 
@@ -43,7 +43,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## clojure.spec
 * **Hosted by:** Alex Miller (@puredanger)
 * **Description:** Open Q&A about spec - bring your questions!
-* **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ, @mgrbyte, @rubenbakker
+* **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ, @mgrbyte, @rubenbakker,@drobban
 
 <a name="organize"/>
 
