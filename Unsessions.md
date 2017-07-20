@@ -36,7 +36,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## The future of REPLs - Unrepl + Unravel
 * **Hosted by:** Paulus Esterhazy (@pesterhazy), Andrea Richiardi (@arichiardi)
 * **Description:** What is the future of Clojure tooling and in particular REPLs? Following up on [Stuart Holloway's Repl Driven Development latest talk](https://vimeo.com/223309989), we will trying to shape what a REPL should look like and why `nRepl` fails on that. We will also explore a very new take on this: `unrepl` (and Paulus's client `unravel`).
-* **Interest:** Add your ID here if interested -- @viesti, @Jell, @Dj3bbZ, @obarbeau, @mi-mina
+* **Interest:** Add your ID here if interested -- @viesti, @Jell, @Dj3bbZ, @obarbeau, @mi-mina, @rubenbakker
 
 <a name="spec"/>
 
