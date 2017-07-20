@@ -8,7 +8,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 | Time | Kesselhaus | Palais | Outside patio (no AV) |
 |--:|:--:|:--:|:--:|
-|7:30 pm| [The future of REPLs](#repls) | [clojure.spec](#spec) | OPEN | 
+|7:30 pm| [The future of REPLs](#repls) | [clojure.spec](#spec) | [Improving the Clojure beginner's experience](#beginners) | 
 |8:30 pm| [Clojure Data Science](#datascience) | [How to organize local Clojure community](#organize) | OPEN | 
 |9:30 pm| [Workflow/business process engine in Clojure](#workflow) | [defjoke](#defjoke) | OPEN |
 
