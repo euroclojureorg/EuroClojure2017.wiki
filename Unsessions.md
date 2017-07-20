@@ -43,7 +43,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## clojure.spec
 * **Hosted by:** Alex Miller (@puredanger)
 * **Description:** Open Q&A about spec - bring your questions!
-* **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ, @mgrbyte
+* **Interest:** Add your ID here if interested -- @bsb, @Dj3bbZ, @mgrbyte, @rubenbakker
 
 <a name="organize"/>
 
@@ -64,4 +64,4 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## Improving the Clojure beginner's experience
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Are you relatively new to Clojure, or proficient in Clojure and interested in broadening the community? Please join and share your experience and thoughts. We'll talk about what Clojure beginners need to be successful--tooling, learning materials, community--and how we can make it better. Will include (but not be limited to) a demo of a new programming environment custom-built for Clojure beginners.
-* **Interest:** Add your ID here if interested -- @joyclark, @realtin, @mi-mina
+* **Interest:** Add your ID here if interested -- @joyclark, @realtin, @mi-mina, @rubenbakker
