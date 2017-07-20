@@ -6,7 +6,7 @@ This wiki page is for suggestions for EuroClojure 2017 "Unsessions". Unsessions 
 
 PLEASE DO NOT CHANGE - email events@cognitect.com
 
-| Time | Kesselhaus | Palais | Room 3 (no AV) |
+| Time | Kesselhaus | Palais | Outside patio (no AV) |
 |--:|:--:|:--:|:--:|
 |7:30 pm| [The future of REPLs](#repls) | [clojure.spec](#spec) | OPEN | 
 |8:30 pm| [Clojure Data Science](#datascience) | [How to organize local Clojure community](#organize) | OPEN | 
