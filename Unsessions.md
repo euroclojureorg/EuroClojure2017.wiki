@@ -22,7 +22,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** Nils Blum-Oeste (nils@blum-oeste.de, @nblumoe on Clojurians-Slack), help/co-host more than welcome!
 * **Description:** People are definitely interested in doing Data Science with Clojure and cool projects, talks and libraries exist. However, a dissatisfaction with the existing ecosystems has also been expressed on multiple occasions. This unsession aims at connecting people interested in Clojure Data Science, to identify and refine the need for libraries, contributors and maintainers. Where should Clojure Data Science be heading? Catching up with Python and R? Establishing a dedicated niche? Becoming a platform for Data Science driven applications? Something completely different? Please join this unsession if you are interested in discussing and shaping these topics.
-* **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin, @viesti, @Jell, @Robsteranium, @jkouros, @julienba, @obarbeau
+* **Interest:** Add your ID here if interested -- @daveliepmann, @wagjo, @joelkuiper, @borkdude, @ViktorSchepik, @vijaykiran, @mariana, @chrjs, @dtolpin, @viesti, @Jell, @Robsteranium, @jkouros, @julienba, @obarbeau, @mi-mina
 
 <a name="defjoke"/>
 
@@ -36,7 +36,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## The future of REPLs - Unrepl + Unravel
 * **Hosted by:** Paulus Esterhazy (@pesterhazy), Andrea Richiardi (@arichiardi)
 * **Description:** What is the future of Clojure tooling and in particular REPLs? Following up on [Stuart Holloway's Repl Driven Development latest talk](https://vimeo.com/223309989), we will trying to shape what a REPL should look like and why `nRepl` fails on that. We will also explore a very new take on this: `unrepl` (and Paulus's client `unravel`).
-* **Interest:** Add your ID here if interested -- @viesti, @Jell, @Dj3bbZ, @obarbeau
+* **Interest:** Add your ID here if interested -- @viesti, @Jell, @Dj3bbZ, @obarbeau, @mi-mina
 
 <a name="spec"/>
 
@@ -64,4 +64,4 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ## Improving the Clojure beginner's experience
 * **Hosted by:** Dave Liepmann (@daveliepmann)
 * **Description:** Are you relatively new to Clojure, or proficient in Clojure and interested in broadening the community? Please join and share your experience and thoughts. We'll talk about what Clojure beginners need to be successful--tooling, learning materials, community--and how we can make it better. Will include (but not be limited to) a demo of a new programming environment custom-built for Clojure beginners.
-* **Interest:** Add your ID here if interested -- @joyclark, @realtin
+* **Interest:** Add your ID here if interested -- @joyclark, @realtin, @mi-mina
